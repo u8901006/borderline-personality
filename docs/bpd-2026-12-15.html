@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BPD Research Daily &middot; 邊緣型人格障礙研究文獻日報 &middot; 2026年12月15日</title>
+<meta name="description" content="2026年12月15日 邊緣型人格障礙研究文獻日報，由 AI 自動彙整最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 120px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-banner { margin-top: 48px; animation: fadeUp 0.5s ease 0.3s both; }
+  .link-card { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); margin-bottom: 10px; }
+  .link-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .link-icon { font-size: 28px; flex-shrink: 0; }
+  .link-info { flex: 1; }
+  .link-name { font-size: 15px; font-weight: 700; color: var(--text); }
+  .link-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .link-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; flex-wrap: wrap; gap: 8px; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 80px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🧠</div>
+    <div class="header-text">
+      <h1>BPD Research Daily &middot; 邊緣型人格障礙研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月15日</span>
+        <span class="badge badge-count">📊 17 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">今日文獻聚焦於邊緣型人格障礙（BPD）的徵象、共病與數位化評估。重點包括解構共病模式、探討身體改造與 BPD 的關聯、以及利用生物標誌物進行風險分層。雖無新的療法突破，但為臨床實踐提供了深入的病理生理與評估視角。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">📊</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>Personality disorder and substance use disorder: an updated review.</h3>
+          <p class="journal-source">Current opinion in psychiatry &middot; Personality disorder and substance use disorder: an updated review.</p>
+          <p>更新綜述指出，人格障礙與物質使用障礙（SUD）常併存，共享基因與神經生物學易受性，建議採用維度化診斷（AMPD/ICD-11/HiTOP）與整合性人格知情介入，以改善臨床預後。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">人格障礙與 SUD 併存患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">整合性人格知情介入；藥物治療輔助</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統獨立治療模式</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">共享病理機制被釐清，支持統一評估與管理策略</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">共病</span><span class="tag">藥物治療</span><span class="tag">維度化診斷</span><span class="tag">數位心理健康</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42937073/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">💉</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Body modifications in personality disorders: a registered conceptual replication of Blay et al. (2023) with extension to a transdiagnostic clinical sample and dimensional models of personality disorders</h3>
+          <p class="journal-source">Research Square &middot; Body modifications in personality disorders: a registered conceptual replication of Blay et al. (2023) with extension to a transdiagnostic clinical sample and dimensional models of personality disorders</p>
+          <p>大規模轉譯研究複刻並擴展至維度模型，發現身體改造（紋身/穿洞）在 BPD 群體中顯著更常見，但與情緒調節困難或自傷行為的顯著關聯不成立，提示其可能為背景而非直接標記。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人門診 BPD 與人格障礙患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（觀察性研究）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無 BPD 對照組</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">BPD 群體身體改造併發率顯著提高，但與情緒調節/自傷無顯著相關</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">身體改造</span><span class="tag">情緒調節</span><span class="tag">自傷/自殺</span><span class="tag">鑑別診斷</span>
+            <a href="https://doi.org/https://doi.org/10.21203/rs.3.rs-11973132/v1" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">🗑️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>Stigma is stigma: A systematic review and meta-analysis of the internalized stigma of mental illness across mental health disorders.</h3>
+          <p class="journal-source">Stigma and Health &middot; Stigma is stigma: A systematic review and meta-analysis of the internalized stigma of mental illness across mental health disorders.</p>
+          <p>大規模 meta 分析證實跨診斷層面，邊緣型人格障礙（BPD）的內化污名與其他精神疾病（精神分裂症、憂鬱症、雙極情感障礙）無顯著差異，強調污名化是普遍挑戰，而非特定診斷專屬。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">各類精神疾病患者（含 BPD 子群）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（流行病學分析）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">不同診斷群組間比較</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">BPD 內化污名スコア與其他群組相近，支持跨診斷污名減少策略</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">污名化與服務</span><span class="tag">共病</span><span class="tag">跨診斷</span>
+            <a href="https://doi.org/https://doi.org/10.1037/sah0000735" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">⚠️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>Depression and risk of future suicidal behaviour in patients with deliberate self-harm.</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Depression and risk of future suicidal behaviour in patients with deliberate self-harm.</p>
+          <p>瑞典國民登記研究發現，在自傷患者中，鬱症診斷不具獨立預測未來自殺風險的能力，而抑鬱症狀嚴重度（連續變項）雖弱顯示關聯，但個體預測效用有限，強調需多維度臨床評估而非單純依賴診斷。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">自傷後接受診斷的成人患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（觀察性研究）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">MDE 與 MADRS-S 評分比較</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">MDE 非獨立預測因子；MADRS-S 分數弱預測，作為更廣泛評估之一分量</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">自傷/自殺</span><span class="tag">情緒調節</span><span class="tag">鑑別診斷</span><span class="tag">流行病學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42815731/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">🤖</span>
+            <span class="utility-low">低實用性</span>
+          </div>
+          <h3>Towards Meaningful Transparency in Civic AI Systems</h3>
+          <p class="journal-source">Journal of Human-Technology Relations &middot; Towards Meaningful Transparency in Civic AI Systems</p>
+          <p>作為跨領域引用，探討 AI 透明化之人本視角，雖非 BPD 核心議題，但其「市民屬體驗」與「行動支援」的概念可啟發 BPD 治療中科技輔助介入的倫理設計。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">精神健康領域 AI 應用使用者（理論延伸）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">透明化介入</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統說明方式</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">提出技術產製、個體經驗、行動支援三質透明化概念</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">數位心理健康</span><span class="tag">家庭與照顧者</span><span class="tag">污名化與服務</span>
+            <a href="https://doi.org/https://doi.org/10.59490/jhtr.2026.4.8300" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#6</span>
+            <span class="emoji-icon">📱</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Dissociation as a marker of emotion dysregulation: An examination in adolescent psychiatric inpatients using ecological momentary assessment.</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Dissociation as a marker of emotion dysregulation: An examination in adolescent psychiatric inpatients using ecological momentary assessment.</p>
+          <p>青少年院內患者研究利用經驗採樣法（EMA），發現解離與負面情緒同時發生的即時關聯，但跨時間預測效果不顯著，提示解離作為情緒調節標誌的機制需進一步生物-心理社會驗證。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">青少年精神科住院患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">經驗採樣法 (EMA) 評估</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無干預對照</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">解離與負面情緒 contemporaneous 關聯顯著，但跨時間預測力不足</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span><span class="tag">創傷與複雜性PTSD</span><span class="tag">數位心理健康</span><span class="tag">兒少BPD</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42637146/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#7</span>
+            <span class="emoji-icon">📚</span>
+            <span class="utility-low">低實用性</span>
+          </div>
+          <h3>Prevalence and Risk Factors of the Panic Attacks among University Students</h3>
+          <p class="journal-source">Qlantic Journal of Social Sciences &middot; Prevalence and Risk Factors of the Panic Attacks among University Students</p>
+          <p>大學生普遍精神健康調查，雖非 BPD 專門樣本，但學業壓力、人際衝突等變數作為 panic attack 風險因子，與 BPD 常見的情緒調節缺陷和壓力敏感性提供了社會生態學背景。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">大學生</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（流行病學調查）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">性別、年齡分層</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">33.3% 軽度/重度 panic attack，主要壓力源為學業與人際衝突</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">共病</span><span class="tag">情緒調節</span><span class="tag">社會學與公共衛生</span>
+            <a href="https://doi.org/https://doi.org/10.55737/qjss.vii-vi.26683" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🎓</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Antisocial and Borderline Personality Disorder Symptoms as Outcome Variables: Comparative Effects of Cognitive Restructuring Technique and Social Skills Training Among Senior Secondary School Students in Sokoto Metropolis</h3>
+          <p class="journal-source">International Journal of Multidisciplinary Innovative Research (IJMIR)</p>
+          <p>認知重構與社交技能訓練對青少年 BPD/反社會症狀均顯示大效應，兩者無顯著差異，提示在學校環境下兩種介入均可作為有效選項。</p>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span><span class="tag">鑑別診斷</span><span class="tag">數位心理健康</span>
+            <a href="https://doi.org/https://doi.org/10.66566/ijmir/2027.v7n1.07" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📖</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>A Theory of Psyche: Depth, Development, Maturity and Their Disorders</h3>
+          <p class="journal-source"></p>
+          <p>理論性文章，未提供實證數據，作為概念框架參考，直接臨床實用性極低。</p>
+          <div class="card-footer">
+            <span class="tag">依戀與心智化</span>
+            <a href="https://doi.org/https://doi.org/10.67291/pflg5567" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧴</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Bőrgyógyászati és Venerológiai Szemle</h3>
+          <p class="journal-source">Bőrgyógyászati és Venerológiai Szemle</p>
+          <p>皮膚科文獻，涵蓋防曬生理機制，無直接 BPD 臨床相關性。</p>
+          <div class="card-footer">
+            <span class="tag">營養與代謝</span>
+            <a href="https://doi.org/https://doi.org/10.7188/bvsz" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧠</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>One Reality Theory: A Framework for Consciousness as Emergent, Recursive Self-Reflection</h3>
+          <p class="journal-source">Zenodo (CERN European Organization for Nuclear Research)</p>
+          <p>意識科學預先印行本，屬概念理論範疇，與 BPD 臨床實踐無直接關聯。</p>
+          <div class="card-footer">
+            <span class="tag">依戀與心智化</span>
+            <a href="https://doi.org/https://doi.org/10.5281/zenodo.25024341" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📈</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Estimation and Inference for High-dimensional Multi-response Growth Curve Model</h3>
+          <p class="journal-source">Statistica Sinica</p>
+          <p>統計方法學文章，涉及高維成長曲線模型，無直接臨床意義。</p>
+          <div class="card-footer">
+            <span class="tag">數位心理健康</span>
+            <a href="https://doi.org/https://doi.org/10.5705/ss.202024.0307" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🎯</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Perfectionism and Emotional Intelligence in Relation to Positive and Negative Affect among Bangladeshi University Students</h3>
+          <p class="journal-source">Journal of Interdisciplinary Perspectives</p>
+          <p>巴基斯坦大學生研究，探討完美主義與情緒智力對情緒影響的相關性，屬心理相關研究，非 BPD 臨床樣本。</p>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span>
+            <a href="https://doi.org/https://doi.org/10.69569/jip.2026.422" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🖥️</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>AI Ground Truth Uncertainty: The Role of Representational Inadequacy and Domain Knowledge</h3>
+          <p class="journal-source">AIS Electronic Library (AISeL)</p>
+          <p>人工智慧標註與地面真實研究，屬計算機科學領域，無直接 BPD 臨床應用。</p>
+          <div class="card-footer">
+            <span class="tag">數位心理健康</span>
+            <a href="https://aisel.aisnet.org/icis2026/datamgmt/datamgmt/16" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>“This is not a Human”: The Effect of Transparency Interventions on the Humanization of Relational Conversational Agents</h3>
+          <p class="journal-source">AIS Electronic Library (AISeL)</p>
+          <p>對話式代理人透明化實驗，探討人類化傾向，具參考意義但非 BPD 核心治療研究。</p>
+          <div class="card-footer">
+            <span class="tag">數位心理健康</span><span class="tag">家庭與照顧者</span>
+            <a href="https://aisel.aisnet.org/icis2026/user_engage/user_engage/3" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📜</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>THE ANTINOMIANISM AS A METHODOLOGICAL BASIS OF THE SOVIET PHILOSOPHY OF PSYCHIATRY</h3>
+          <p class="journal-source">Problems of Social Hygiene Public Health and History of Medicine</p>
+          <p>蘇聯精神病學哲學史文章，屬學術史研究，無臨床實用性。</p>
+          <div class="card-footer">
+            <span class="tag">社會學與公共衛生</span>
+            <a href="https://doi.org/https://doi.org/10.32687/0869-866x-2026-34-2-279-284" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💉</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Body modifications in personality disorders: a registered conceptual replication of Blay et al. (2023) with extension to a transdiagnostic clinical sample and dimensional models of personality disorders</h3>
+          <p class="journal-source">Research Square</p>
+          <p>（見 top_picks rank 2），已歸類至精選，此處僅作備註。</p>
+          <div class="card-footer">
+            <span class="tag">身體改造</span><span class="tag">情緒調節</span>
+            <a href="https://doi.org/https://doi.org/10.21203/rs.3.rs-11973132/v1" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">DBT</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">情緒調節</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">5</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">自傷/自殺</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">創傷與複雜性PTSD</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">神經影像學</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+              <span class="topic-count">0</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">藥物治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">營養與代謝</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+              <span class="topic-count">0</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">運動與身體活動</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+              <span class="topic-count">0</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">睡眠</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+              <span class="topic-count">0</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">兒少BPD</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+              <span class="topic-count">0</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">家庭與照顧者</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">污名化與服務</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">共病</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">鑑別診斷</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">數位心理健康</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">復原</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+              <span class="topic-count">0</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">依戀與心智化</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">社會學與公共衛生</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+              <span class="topic-count">1</span>
+            </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">邊緣型人格障礙</span><span class="keyword">BPD</span><span class="keyword">情緒調節</span><span class="keyword">共病</span><span class="keyword">污名化</span></div></div>
+
+  <div class="links-banner">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank">
+      <span class="link-icon">🏥</span>
+      <span class="link-info">
+        <span class="link-name">李政洋身心診所首頁</span>
+        <span class="link-desc">專業身心科醫療服務</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank">
+      <span class="link-icon">📬</span>
+      <span class="link-info">
+        <span class="link-name">訂閱電子報</span>
+        <span class="link-desc">定期接收最新身心醫學資訊</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank">
+      <span class="link-icon">☕</span>
+      <span class="link-info">
+        <span class="link-name">Buy Me a Coffee</span>
+        <span class="link-desc">支持本研究計畫持續運作</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; Semantic Scholar &middot; OpenAlex &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/borderline-personality">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>

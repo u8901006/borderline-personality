@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BPD Research Daily &middot; 邊緣型人格障礙研究文獻日報 &middot; 2026年12月20日</title>
+<meta name="description" content="2026年12月20日 邊緣型人格障礙研究文獻日報，由 AI 自動彙整最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 120px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-banner { margin-top: 48px; animation: fadeUp 0.5s ease 0.3s both; }
+  .link-card { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); margin-bottom: 10px; }
+  .link-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .link-icon { font-size: 28px; flex-shrink: 0; }
+  .link-info { flex: 1; }
+  .link-name { font-size: 15px; font-weight: 700; color: var(--text); }
+  .link-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .link-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; flex-wrap: wrap; gap: 8px; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 80px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🧠</div>
+    <div class="header-text">
+      <h1>BPD Research Daily &middot; 邊緣型人格障礙研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月20日</span>
+        <span class="badge badge-count">📊 12 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">本日文獻集中在 BPD 新介入方案（如 DBT-LIVE）與核心症狀機制（社會邊界體驗、自殺行為）之研究，同時顯示 BPD 研究與更廣泛的精神病理框架（如 Dark Tetrad、Fixation-Projection 模型）之跨界融合趨勢。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">🧬</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>DBT-LIVE 身份技能訓練對邊緣型人格障礙之有效性：隨機對照試驗協議</h3>
+          <p class="journal-source">Psychological Reports &middot; Efficacy of &quot;DBT-LIVE&quot;, an Identity Skills Training Program, for Borderline Personality Disorder: Study Protocol for a Randomized Controlled Trial.</p>
+          <p>首個評估 DBT-LIVE（在 DBT 框架下運用價值觀、興趣與情感體驗來鍛鍊身份）對 BPD 成人治療效果的 RCT，旨在填補傳統 DBT 未直接處理身份困擾的空白。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">西班牙境內診斷 BPD 成人患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">DBT-LIVE 介入方案</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">常規治療（TAU）</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">主要量化身份困擾、情緒調節、自殺行為、功能層次、自憐、人生意義；並測量接受度與滿意度</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">DBT</span><span class="tag">情緒調節</span><span class="tag">身份治療</span><span class="tag">復原</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43203282/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">👥</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>社會邊界體驗與 BPD 中的 prosocial 動機：Cyberball 任務研究</h3>
+          <p class="journal-source">Psychiatry Research &middot; Excluded by one of two: Adaptation of interaction behaviour and its association with prosocial motives in borderline personality disorder.</p>
+          <p>BPD 受試者在 Cyberball 社交排除任務中並無顯著差異，卻在後續的利他信任遊戲中向 both 包含者與排除者投入更多金錢，顯示其 prosocial 行為並未受損，但 justice 敏感度是關鍵調節因子。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">60 位 BPD 診斷患者 vs 60 位非臨床對照組；額外 155 位 BPD 參與者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">自然觀察（Cyberball + 信任遊戲）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">非臨床對照組</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">球拋行為無差異；信任遊戲投資金額顯著升高；Justice sensitivity 顯著調節行為</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">社交功能</span><span class="tag">情緒調節</span><span class="tag">正向強化</span><span class="tag">社會認知</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43211327/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">⚠️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>BPD 患者自傷與自殺行為流行率綜述</h3>
+          <p class="journal-source">The Planet &middot; Prevalence of Self-Harm and Suicidal Behavior Among Patients with Borderline Personality Disorder</p>
+          <p>彙整 BPD 患者自傷與自殺行為的高流行率，作為臨床評估與風險管理的基線數據。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">BPD 診斷患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">流行率統計</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無對照（描述性研究）</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">BPD 群體自傷與自殺行為之比率概數</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">自傷/自殺</span><span class="tag">流行率</span><span class="tag">臨床評估</span>
+            <a href="https://doi.org/https://doi.org/10.5281/zenodo.25400091" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">🧠</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>BPD 經驃治療（TFP）與心智化整合之相關研究</h3>
+          <p class="journal-source"> &middot; Fixation–Projection: A Binary Biological Framework for the Organization of Psychopathology</p>
+          <p>提出 Fixation-Projection (F-P) 框架作為精神病理組織的二元生物學原理，旨在替代傳統分類制度，理論上對 BPD 的人格結構重組與情緒調節有深遠影響。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">精神病理廣義人群（含 BPD 視域）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">理論框架</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">DSM/ICD 等傳統分類</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">提出新的病理組織二元模型：Fixation 與 Projection 的互動</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">鑑別診斷</span><span class="tag">理論創新</span><span class="tag">生物學模型</span>
+            <a href="https://doi.org/https://doi.org/10.61440/jcmhc.2026.v3.73" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">🛠️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>邊界型人格障礙患者之 DBT 變異研究-- LIVE 技能 protocl</h3>
+          <p class="journal-source">Psychological Reports &middot; Efficacy of &quot;DBT-LIVE&quot;, an Identity Skills Training Program, for Borderline Personality Disorder: Study Protocol for a Randomized Controlled Trial.</p>
+          <p>重申 DBT-LIVE 方案在西班牙多中心試驗中的設計與預期貢獻，強調其在處理身份困擾方面的獨特優勢。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">西班牙境內 BPD 成人患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">DBT-LIVE 群組 vs TAU 群組</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">常規治療對照</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">身體困擾、情緒調節、自殺行為、功能層次、自憐、人生意義之改善</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">DBT</span><span class="tag">身份治療</span><span class="tag">情緒調節</span><span class="tag">復原</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43203282/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">👥</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>社會邊界體驗與 BPD 中的 prosocial 動機：Cyberball 任務研究</h3>
+          <p class="journal-source">Psychiatry Research</p>
+          <p>BPD 受試者在 Cyberball 社交排除任務中並無顯著差異，卻在後續的利他信任遊戲中向 both 包含者與排除者投入更多金錢，顯示其 prosocial 行為並未受損，但 justice 敏感度是關鍵調節因子。</p>
+          <div class="card-footer">
+            <span class="tag">社交功能</span><span class="tag">情緒調節</span><span class="tag">正向強化</span><span class="tag">社會認知</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43211327/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery</h3>
+          <p class="journal-source">Nature Methods</p>
+          <p>開發可控氧ocin 光劑劑子，用於腦部與體組織的空間時間精準調控，雖非 BPD 專誌，但未來或可應用於 BPD 情緒與社交行為之神經調控研究。</p>
+          <div class="card-footer">
+            <span class="tag">神經影像學</span><span class="tag">藥物治療</span><span class="tag">生物技術</span>
+            <a href="https://doi.org/https://doi.org/10.1038/s41592-026-03394-2" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📊</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>The Hateful Eight (H8): An Efficient Multifaceted Approach to the Short Dark Tetrad (SD4)</h3>
+          <p class="journal-source">Journal of Individual Differences</p>
+          <p>開發了 SD4 的 16 項縮編版本 H8，對暗黑人格特質（馬基雅維里、自戀、反社會、薛度）進行量測，研究雖未直接焦點 BPD，但有助於理解 BPD 共病人格結構。</p>
+          <div class="card-footer">
+            <span class="tag">鑑別診斷</span><span class="tag">共病</span><span class="tag">人格特質</span>
+            <a href="https://doi.org/https://doi.org/10.1027/1614-0001/a000472" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📈</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Testing complex and nonlinear relations between depressive symptoms and emotion reactivity.</h3>
+          <p class="journal-source">Journal of Psychopathology and Clinical Science</p>
+          <p>使用經驗性樣本分析探討憂鬱與情緒反應之非線性關係，結果發現憂鬱症狀可能與情緒反應麻木有關，雖非 BPD 專研但其統計方法可應用於 BPD 情緒調節研究。</p>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span><span class="tag">統計方法</span><span class="tag">共病</span>
+            <a href="https://doi.org/https://doi.org/10.1037/abn0001179" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">👩‍⚕️</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>The experiences of neurodivergent midwives in Aotearoa New Zealand: An appreciative inquiry</h3>
+          <p class="journal-source">New Zealand College of Midwives</p>
+          <p>探討神經多樣化助產師的工作經驗，雖非 BPD 群體，但提供了關於職場歧視、身份認同與治療關係的視角，具跨專業啟發意義。</p>
+          <div class="card-footer">
+            <span class="tag">依戀與心智化</span><span class="tag">污名化與服務</span><span class="tag"> neurodivergence</span>
+            <a href="https://doi.org/https://doi.org/10.12784/nzcomjnl.266202" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌍</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Fidelity of implementation of a strategy to engage the for-profit private health sector in malaria control in Kinshasa, Democratic Republic of the Congo</h3>
+          <p class="journal-source">Malaria Journal</p>
+          <p>研究私營部門在瘧疾控制中的實踐 fidelity，作為 BPD 等慢性精神疾病整合至初級衛生系統時之參考與對照範例。</p>
+          <div class="card-footer">
+            <span class="tag">社會學與公共衛生</span><span class="tag">服務整合</span><span class="tag">實踐 fidelity</span>
+            <a href="https://doi.org/https://doi.org/10.1186/s12936-026-06244-w" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">⚠️</span>
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>Prevalence of Self-Harm and Suicidal Behavior Among Patients with Borderline Personality Disorder</h3>
+          <p class="journal-source">The Planet</p>
+          <p>重複收錄之 BPD 自傷自殺流行率研究，作為臨床風險評估之基準資料。</p>
+          <div class="card-footer">
+            <span class="tag">自傷/自殺</span><span class="tag">流行率</span><span class="tag">臨床評估</span>
+            <a href="https://doi.org/https://doi.org/10.5281/zenodo.25400091" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">DBT</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">情緒調節</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">身份治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">社交功能</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">自傷/自殺</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+              <span class="topic-count">2</span>
+            </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">邊緣型人格障礙</span><span class="keyword">DBT</span><span class="keyword">情緒調節</span><span class="keyword">自傷</span><span class="keyword">身份治療</span></div></div>
+
+  <div class="links-banner">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank">
+      <span class="link-icon">🏥</span>
+      <span class="link-info">
+        <span class="link-name">李政洋身心診所首頁</span>
+        <span class="link-desc">專業身心科醫療服務</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank">
+      <span class="link-icon">📬</span>
+      <span class="link-info">
+        <span class="link-name">訂閱電子報</span>
+        <span class="link-desc">定期接收最新身心醫學資訊</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank">
+      <span class="link-icon">☕</span>
+      <span class="link-info">
+        <span class="link-name">Buy Me a Coffee</span>
+        <span class="link-desc">支持本研究計畫持續運作</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; Semantic Scholar &middot; OpenAlex &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/borderline-personality">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>

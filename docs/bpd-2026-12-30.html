@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BPD Research Daily &middot; 邊緣型人格障礙研究文獻日報 &middot; 2026年12月30日</title>
+<meta name="description" content="2026年12月30日 邊緣型人格障礙研究文獻日報，由 AI 自動彙整最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 120px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-banner { margin-top: 48px; animation: fadeUp 0.5s ease 0.3s both; }
+  .link-card { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: rgba(255,250,242,0.92); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); margin-bottom: 10px; }
+  .link-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .link-icon { font-size: 28px; flex-shrink: 0; }
+  .link-info { flex: 1; }
+  .link-name { font-size: 15px; font-weight: 700; color: var(--text); }
+  .link-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .link-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; flex-wrap: wrap; gap: 8px; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 80px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🧠</div>
+    <div class="header-text">
+      <h1>BPD Research Daily &middot; 邊緣型人格障礙研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月30日</span>
+        <span class="badge badge-count">📊 12 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">本日文獻集中探討邊緣型人格障礙（BPD）的核心病理機制（情緒調節、心智化、衝動性）與實務治療方向（藥物多療、營養介入、創傷關聯功能受損）。多篇研究強調情緒調節在從創傷到功能受損的中介路徑，以及BPD與進食障礙、自閉症譜系的共病鑑別，顯示出跨診斷視野下的治療需求日益凸顯。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">🧠</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>從童年創傷到功能受損：邊緣型人格障礙情緒調節與衝動性的中介作用</h3>
+          <p class="journal-source">Frontiers in Psychology &middot; From childhood trauma to functional impairment in borderline personality disorder: the mediating role of emotion dysregulation and impulsivity</p>
+          <p>童年創傷透過情緒調節與衝動性顯著預測BPD患者的功能受損，情緒忽視與情緒忽視是關鍵創傷亞型，結果支持累積創傷而非單一創傷類型的觀點，臨床上應優先採創傷知照療法介入。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">203例BPD門診患者（平均年齡24.4歲，女性84.7%）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無特定介入，為觀察性研究</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">調整性別與年齡後之中介模型</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">功能受損（FAST評分），創傷類型（CTQ）與情緒調節/衝動性之中介效果</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">創傷與複雜性PTSD</span><span class="tag">情緒調節</span><span class="tag">衝動性</span><span class="tag">基模治療</span>
+            <a href="https://www.semanticscholar.org/paper/b0efa6ec2e92d1490427184ec0a953b2558939b9" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">💡</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>情緒調節為邊界型人格障礙的核心特徵：與衝動性與症狀嚴重度的關聯</h3>
+          <p class="journal-source">Journal of Clinical Medicine &middot; Emotion Dysregulation as a Core Feature of Borderline Personality Disorder: Associations with Impulsivity and Symptom Severity in Emerging Adulthood</p>
+          <p>情緒調節缺陷是BPD的核心標記，特別是衝動、意識清晰與情緒清晰三個維度能區別BPD與非臨床群組，總分&gt;129使BPD可能性增加12倍，臨床上應著重早期情緒識別與調節訓練。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">184位新成年人（BPD 44例，非臨床 140例）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無特定介入，為相關研究</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">非臨床對照群</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">情緒調節量表(DERS)得分、衝動性(UPPS-P)及BPD診斷之關聯</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span><span class="tag">鑑別診斷</span><span class="tag">衝動性</span><span class="tag">DBT</span>
+            <a href="https://www.semanticscholar.org/paper/a0ed7d3ff08b865fb2eba0dedc07f7dac73e7454" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">⚠️</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>邊界型人格障礙中易感性 narcissism 的臨床意義：情緒調節、身份困擾與拒絕敏感</h3>
+          <p class="journal-source">Personality and Mental Health &middot; Vulnerable Narcissism in Borderline Personality Disorder: Impact on Emotion Dysregulation, Identity Disturbance, and Rejection Sensitivity in Psychiatric Inpatients</p>
+          <p>共現易感性 narcissism 的BPD患者，情緒調節、身份困擾與拒絕敏感均顯著惡化，這群患者住院率最高、住院天數最長，臨床上應主動篩查VN特徵以調整治療強度與安全防護。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">97例精神科住院患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無特定介入，為跨診斷研究</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">BPD單獨群、症狀輕微群、正常群</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">情緒調節、身份困擾、拒絕敏感評分；住院率與天數</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">共病</span><span class="tag">情緒調節</span><span class="tag">身份困擾</span><span class="tag">拒絕敏感</span>
+            <a href="https://www.semanticscholar.org/paper/a01c78dc7b7b78392f9d0b452f2058c1cec19e33" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">🔥</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>認知重構在邊界型人格障礙怒氣調節中的關鍵作用：認知情緒調節與依戀樣式</h3>
+          <p class="journal-source">Psychiatry Research Communications &middot; Predictors of Anger Dysregulation in Borderline Personality Disorder: The Role of Cognitive Emotion Regulation and Attachment Orientations</p>
+          <p>BPD患者表現出較高的易怒、衝動性怒氣表達與控制力不足，正重構是改善怒氣控制的關鍵認知策略，臨床上應在治療中融入認知重構與依戀樣式介入。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">113位女性（BPD 55例，健康對照 58例）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無特定介入，為觀察性研究</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">健康對照群</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">易怒、怒氣表達/控制、認知情緒調節策略、依戀樣式</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span><span class="tag">愤怒</span><span class="tag">依戀</span><span class="tag">認知行為</span>
+            <a href="https://www.semanticscholar.org/paper/a72ae305992fa132f506f288de30734a07681527" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">🥗</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>飲食模式與情緒調節在邊界型人格與飲食障礙中的共性機制</h3>
+          <p class="journal-source">Scientific Reports &middot; Dietary patterns and emotion dysregulation in borderline personality disorder and eating disorders as a shared mechanism underlying symptom severity</p>
+          <p>BPD與飲食障礙患者的飲食模式差異顯著，低omega-3攝取與地中海飲食依從性差是關鍵，情緒調節完全中介飲食與症嚊度之間的關係，營養介入作為輔助治療具潛力。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">BPD 40例、ED 22例、BPD+ED 37例、HC 37例</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無特定介入，為觀察性研究</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">健康對照群及不同診斷群</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">飲食模式(FFQ-6)、情緒調節(EDS)與症嚴度的關聯與中介效果</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">營養與代謝</span><span class="tag">情緒調節</span><span class="tag">共病</span><span class="tag">跨診斷</span>
+            <a href="https://www.semanticscholar.org/paper/838f08cbfd0141ef7647a15b7ec3f31a1759a92c" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#6</span>
+            <span class="emoji-icon">🔮</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>心智化困難在邊界型人格障礙衝動性中的角色：年輕成人的研究</h3>
+          <p class="journal-source">Brain Science &middot; Mentalization, Emotional Dysregulation, and Emotion-Related Impulsivity in Young Adults with Borderline Personality Disorder</p>
+          <p>BPD患者對心智狀態的不確定性顯著高於非臨床對照，且與情緒相關衝動性（特別是負向急躁）相關，心智化評估可能成為識別衝動風險與早期介入的新指標。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">166位16-25歲年輕成人（BPD 45例，非臨床 121例）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無特定介入，為相關研究</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">非臨床對照群</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">心智化(RFQ-8)、情緒調節(DERS)、衝動性(UPPS-P)之間的關聯</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">心智化</span><span class="tag">衝動性</span><span class="tag">情緒調節</span><span class="tag">DBT</span>
+            <a href="https://www.semanticscholar.org/paper/3cbb7cac68f604b47a41d4aa2b1232aa4e59d435" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#7</span>
+            <span class="emoji-icon">💊</span>
+            <span class="utility-low">低實用性</span>
+          </div>
+          <h3>邊界型人格障礙的心理藥物多療模式：德國九家精神科醫院10年處方趨勢分析</h3>
+          <p class="journal-source">Pharmacopsychiatry &middot; Psychotropic Polypharmacy in Patients with Borderline Personality Disorder: An Analysis of Prescription Data from Nine German Psychiatric Hospitals</p>
+          <p>BPD患者精神藥物多療率在10年中略有變動，無特藥獲批，抗憂鬱藥物與抗精神病藥物為主，奎來平為常用抗精神病藥物，亞哌薛酸趨勢上升，臨床上需持續監控處方習慣並期待證據性治療指南。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">15,531例BPD患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">精神藥物處方模式</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無合併症、合併症、次級診斷三組</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">精神藥物多療率、處方變遷、主要藥物類別</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">藥物治療</span><span class="tag">流行病學</span><span class="tag">多療</span><span class="tag">臨床監控</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43250697/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧩</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>邊界型人格障礙與自閉症譜系：情緒困擾觸發源頭的探索性研究</h3>
+          <p class="journal-source">Advances in Neurodevelopmental Disorders</p>
+          <p>自閉症與BPD的觸發因素存在重疊，感官過載與覺得「異常或他人不可接受」是自閉症群體情緒困擾的常見觸發因素，臨床上需謹慎鑑別診斷，避免誤診。</p>
+          <div class="card-footer">
+            <span class="tag">鑑別診斷</span><span class="tag">自閉症譜系</span><span class="tag">情緒困擾</span><span class="tag">共病</span>
+            <a href="https://www.semanticscholar.org/paper/5b807bba20f90ef44a2a2b2e9b6bed5d02843617" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧠</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>邊界型人格障礙與神經性厭食症中情緒調節的重疊與區別</h3>
+          <p class="journal-source">European psychiatry</p>
+          <p>BPD與神經性厭食症在情緒調節神經機制上存在差異，BPD患者顯示前額葉皮質與腹側前扣帶皮質激活增強，結果支持障礙特定的神經影像學特徵，有助於區診與針對性神經調節研究。</p>
+          <div class="card-footer">
+            <span class="tag">神經影像學</span><span class="tag">情緒調節</span><span class="tag">共病</span><span class="tag">飲食障礙</span>
+            <a href="https://www.semanticscholar.org/paper/bcb1a4d633adf96466fcc4975fe59668f8dd0653" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">⚖️</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>邊界型人格症狀與刑事關聯之間的中介機制：情緒調節與內耻感</h3>
+          <p class="journal-source">Psychiatry, Psychology and Law</p>
+          <p>研究未提供完整摘要，但題目顯示探討情緒調節與內耻感在BPD症狀與刑事行為間的中介作用，屬於前沿臨床問題，需待後續資料補充。</p>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span><span class="tag">內耻感</span><span class="tag">刑事行為</span><span class="tag">共病</span>
+            <a href="https://www.semanticscholar.org/paper/8c322733e3e4299265c3a49434d24bbec3c5d34c" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🛡️</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>邊界型人格障礙的前境治療：童年 maltreatment、社會認知與情緒調節的機制研究</h3>
+          <p class="journal-source">Journal of Affective Disorders</p>
+          <p>童年創傷類型與累積嚴重度與社會認知障礙（面部情緒辨識、思念圖像任務）相關，情緒調節在其中扮演關鍵角色，結果支持創傷介入與社會認知訓練的雙重價值。</p>
+          <div class="card-footer">
+            <span class="tag">創傷與複雜性PTSD</span><span class="tag">情緒調節</span><span class="tag">社會認知</span><span class="tag">童年創傷</span>
+            <a href="https://www.semanticscholar.org/paper/a55fbea3756a9ab5dfff6247aa3f3d26ddc6624d" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📊</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>邊界型人格障礙的認知行為與家庭治療：觸發因素與治療策略</h3>
+          <p class="journal-source">Current Psychology</p>
+          <p>情緒調節、重視幸福感與情感差異之間存在動態關聯，情緒調節預測次日幸福感差異，結果提倡在治療中關注當下情緒體驗與幸福感目標的協調一致性。</p>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span><span class="tag">認知行為</span><span class="tag">幸福感</span><span class="tag">日誌追蹤</span>
+            <a href="https://www.semanticscholar.org/paper/3cc02983a961a53f0b8a8484171af6fedc4ba54d" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">情緒調節</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">5</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">創傷與複雜性PTSD</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">鑑別診斷</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">DBT</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">營養與代謝</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+              <span class="topic-count">1</span>
+            </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">情緒調節</span><span class="keyword">創傷</span><span class="keyword">鑑別診斷</span><span class="keyword">DBT</span><span class="keyword">營養</span><span class="keyword">心智化</span><span class="keyword">多療</span></div></div>
+
+  <div class="links-banner">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank">
+      <span class="link-icon">🏥</span>
+      <span class="link-info">
+        <span class="link-name">李政洋身心診所首頁</span>
+        <span class="link-desc">專業身心科醫療服務</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank">
+      <span class="link-icon">📬</span>
+      <span class="link-info">
+        <span class="link-name">訂閱電子報</span>
+        <span class="link-desc">定期接收最新身心醫學資訊</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank">
+      <span class="link-icon">☕</span>
+      <span class="link-info">
+        <span class="link-name">Buy Me a Coffee</span>
+        <span class="link-desc">支持本研究計畫持續運作</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; Semantic Scholar &middot; OpenAlex &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/borderline-personality">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
